@@ -1,5 +1,22 @@
 % Please, preserve year ordering
 %%%%%%%%
+% 2027 %
+%%%%%%%%
+
+@inproceedings{piarulli2027tenstorrent,
+  author = {Piarulli, Lorenzo and De Rosso, Marco and Almerol, Jenny Lynn and Boella, Elisabetta and De Sensi, Daniele and Gregori, Daniele and Spera, Mario},
+  title = {Assessing {Tenstorrent} {AI} Accelerators for Scientific Computing},
+  abstract = {As AI accelerators attract growing investment and proliferate in supercomputers, understanding whether they can efficiently run traditional scientific kernels is critical for the future of high-performance computing. We evaluate two generations of Tenstorrent RISC-V AI dataflow accelerators, Wormhole and Blackhole, on stencil and N-body kernels. We develop heterogeneous implementations of both kernels and a fully on-device stencil. Our analysis of dataflow coordination across Tensix cores reveals both strengths and a fundamental limitation: the native 32x32 tile format. Designed for dense tensor operations, this format forces padding and costly layout conversions and is poorly suited to the element-level access patterns of scientific kernels, such as neighbor shifts in stencils. For N-body, forming 32x32 interaction blocks requires coordinate replication, further increasing storage and data movement. The lack of native double-precision support also limits these accelerators' suitability for precision-sensitive simulations. Despite these architectural limitations, our results are encouraging, with Blackhole outperforming Wormhole by up to 3.7x. For the stencil, the on-device implementation on Blackhole is up to 14x faster than a single-core CPU baseline; although it does not yet outperform multi-core CPU and GPU implementations in execution time, it shows promising energy and cost efficiency. For the N-body application, the heterogeneous implementation on Blackhole is up to 7.3x faster than a mixed-precision OpenMP baseline optimized with AVX-512 intrinsics and executed using 32 OpenMP threads. Compared with an NVIDIA H100 GPU, it also achieves up to 1.4x shorter execution times while consuming less energy and incurring a lower purchase cost.},
+  year = {2027},
+  booktitle = {2027 35th Euromicro International Conference on Parallel, Distributed and Network-based Processing (PDP)},
+  doi = {To Appear},
+  abbr = {PDP27},
+  bibtex_show = {true},
+  altmetric = {true},
+  dimensions = {true},
+}
+
+%%%%%%%%
 % 2026 %
 %%%%%%%%
 
